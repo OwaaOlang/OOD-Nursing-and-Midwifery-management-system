@@ -252,3 +252,21 @@ with tab6:
     st.subheader("📜 Audit Log — Who Did What?")
     st.dataframe(audit_df, use_container_width=True)
     st.caption("Every Register, Payment, Archive, Restore and Delete is recorded here.")
+# ---------- FOOTER ----------
+st.markdown("---")
+st.markdown(
+    """
+    <div style='text-align:center; padding:15px;'>
+        <p style='font-size:16px; font-weight:bold; color:#1E3A8A; margin:0;'>
+            Built by Owaa Olang 😁
+        </p>
+        <p style='font-size:13px; color:#64748B; margin:5px 0 0 0;'>
+            OOD Nursing and Midwifery Institute Management System • Director's Edition
+        </p>
+        <p style='font-size:12px; color:#94A3B8; margin:2px 0 0 0;'>
+            For demo & licensing • WhatsApp: OOD Systems
+        </p>
+    </div>
+    """,
+    unsafe_allow_html=True
+)
