@@ -179,9 +179,10 @@ with tab3:
                     new_paid = paid_v + add_pay
                     new_bal = total_v - new_paid
                     new_status = "Paid" if new_bal<=0 else "Partial"
-                    df.loc[df["ID"]==pick_id, "Fees Paid"] = new_paid
-                    df.loc[df["ID"]==pick_id, "Balance"] = new_bal
-                    df.loc[df["ID"]==pick_id, "Status"] = new_status
+                    idx = df.index[df["ID"]==pick_id].tolist()[0]
+                    df.at[idx, "Fees Paid"] = str(int(new_paid))
+                    df.at[idx, "Balance"] = str(int(new_bal))
+                    df.at[idx, "Status"] = new_status
                     save_file(df, STUDENTS_FILE)
                     rid = next_receipt(pay_df)
                     prow = pd.DataFrame([[rid, pick_id, row["Name"], row["Class"], add_pay, new_bal, datetime.now().strftime("%Y-%m-%d %H:%M"), "Admin"]], columns=PAYMENTS_COLS)
