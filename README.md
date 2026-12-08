@@ -18,17 +18,7 @@ GitHub: https://github.com/OwaaOlang/OOD-Nursing-and-Midwifery-management-system
 
 
 
-# 🏫 OOD Nursing and Midwifery Institute — Management System
 
-**Director's Edition • Clean Blue / White • Works on Phone & Computer**
-
-Live Demo: https://ood-nursing-and-midwifery-management-system-cafhejkcluxdedborm.streamlit.app/
-
-A complete management system built for Nursing & Midwifery Schools in Uganda.
-
-No paper. No Excel stress. See everything in one screen.
-
----
 
 ## ✨ What It Does
 
