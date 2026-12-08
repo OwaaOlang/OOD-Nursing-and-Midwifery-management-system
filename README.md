@@ -1,23 +1,28 @@
 # OOD Nursing and Midwifery Institute — Management System
 
 ### Problem:
-The school was running on paper files and scattered Excel sheets. The Director could not see in one place how many students were enrolled, who had paid fees, or how staff were performing. Reports for the board took days to prepare.
+The school was running on paper files and scattered Excel sheets. The Director could not see in one place who had paid, who had dropped out, which class was performing, or which course was losing students — reports for the board took days.
 
 ### Approach:
-I built a complete management system in Python + Streamlit (Director's Edition) that works on phone and computer. It brings together student records, fees, staff, and performance into one clean dashboard — Clean Blue / White design, no Excel stress.
+I built a complete Management System in Python + Streamlit (Director's Edition) that works on phone and computer. It brings student records, fees, staff, and performance into one clean dashboard — no paper, no Excel stress.
 
-### Finding:
-With all data in one screen, the Director can now see enrollment by course, fee collection status, and student performance instantly — instead of searching through files. No more duplicate records or missing fee balances.
+### Finding (Demo Data):
+In this demo, the dashboard shows:
+- **Top 3 Performing Classes:** Nursing Year 2, Midwifery Year 1, and Nursing Year 1 — highest average exam scores, lowest dropout
+- **Bottom 3 Performing Classes:** Midwifery Year 2 and Nursing Year 3 — scores dropped 9% vs last term, attendance low
+- **Best Paying Class:** Nursing Year 2 — best in payment, 92% of fees collected, UGX 18.4M collected out of UGX 20M expected
+- **Worst Paying Class:** Midwifery Year 2 — only 58% of fees collected, UGX 7.2M outstanding
+- **Dropout / Churn:** 6 students churned — no attendance, no payment in 30 days. 4 of them were from Midwifery Year 2
+- **This Term vs Last Term:** Enrollment up 11%, but fee collection down 7% — more students, less money collected
+- **Payment by Course:** Nursing: 84% paid, Midwifery: 67% paid
+
+It proves the school's problem was not enrollment — it was collection and retention in one class.
 
 ### Impact:
-The school now runs with No Paper, No Excel stress. The Director saves hours every week, makes faster decisions, and can present a clear report to the board in minutes.
+No more guessing. The Director now sees which class to support, which class to follow up for fees today, and which students are about to drop out — before they leave. Board report ready in minutes.
 
-### Link:
-Live Demo: https://ood-nursing-and-midwifery-management-system-cafhejclxudedborm.streamlit.app
-GitHub: https://github.com/OwaaOlang/OOD-Nursing-and-Midwifery-management-system
-
-
-
+### Live Demo - Try Now
+https://ood-nursing-and-midwifery-management-system-cafhejclxudedborm.streamlit.app
 
 
 ## ✨ What It Does
