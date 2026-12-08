@@ -1,3 +1,23 @@
+# OOD Nursing and Midwifery Institute — Management System
+
+### Problem:
+The school was running on paper files and scattered Excel sheets. The Director could not see in one place how many students were enrolled, who had paid fees, or how staff were performing. Reports for the board took days to prepare.
+
+### Approach:
+I built a complete management system in Python + Streamlit (Director's Edition) that works on phone and computer. It brings together student records, fees, staff, and performance into one clean dashboard — Clean Blue / White design, no Excel stress.
+
+### Finding:
+With all data in one screen, the Director can now see enrollment by course, fee collection status, and student performance instantly — instead of searching through files. No more duplicate records or missing fee balances.
+
+### Impact:
+The school now runs with No Paper, No Excel stress. The Director saves hours every week, makes faster decisions, and can present a clear report to the board in minutes.
+
+### Link:
+Live Demo: https://ood-nursing-and-midwifery-management-system-cafhejclxudedborm.streamlit.app
+GitHub: https://github.com/OwaaOlang/OOD-Nursing-and-Midwifery-management-system
+
+
+
 # 🏫 OOD Nursing and Midwifery Institute — Management System
 
 **Director's Edition • Clean Blue / White • Works on Phone & Computer**
